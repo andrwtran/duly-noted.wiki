@@ -6,23 +6,22 @@ Hosted on Heroku
 
 Signup, log in, demo user
 
-* New users can sign up to create an account.
-* Existing users can log in.
-* A demo login button to login and try out all features without an account.
-* A logged in user is redirected to the main page allowing them to create, browse, edit, and delete notes.
+* New users can sign up
+* Existing users can log in
+* Demo login button to try out all features without an account.
 
 Notes
 
-* Feature restricted to logged in users
+* Restricted to logged in users
 * Create a new note
 * Edit a note
-* Delete a notes
+* Delete a note
 * Browse other notes
 
 Books
 
-* Feature restricted to logged in users
-* Create a new books to hold user's notes
-* Edit name of or notes in a book
+* Restricted to logged in users
+* Create a new book to hold user's notes
+* Edit name of a book and notes in that book
 * Delete book (and all notes in it)
 * Browse a list of user's books
