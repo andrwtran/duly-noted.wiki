@@ -12,7 +12,6 @@ Signup, log in, demo user
 
 Notes
 
-* Restricted to logged in users
 * Create a new note
 * Edit a note
 * Delete a note
@@ -20,7 +19,6 @@ Notes
 
 Books
 
-* Restricted to logged in users
 * Create a new book to hold user's notes
 * Edit name of a book and notes in that book
 * Delete book (and all notes in it)
@@ -28,9 +26,10 @@ Books
 
 Tags
 
-* Create a tag
+* Create a new tag
 * Add or remove tags from notes
-* Display all notes corresponding to a tag
+* Browse a list of user's tags
+* Clicking on a tag display all tagged notes
 
 --------------------------------------------
 
