@@ -33,7 +33,7 @@ Database Schema:
 `Books`
 | id  | int |
 | ------------- | ------------- |
-| book_name  | varchar  |
+| book_name  | string (100)  |
 | userId | int |
 
 `userId` references `Users` table
@@ -44,7 +44,7 @@ Database Schema:
 `Notes`
 | id  | int |
 | ------------- | ------------- |
-| note_name  | varchar  |
+| note_name  | string (100) |
 | note_txt  | text  |
 | bookId  | int  |
 
@@ -55,16 +55,16 @@ Database Schema:
 `Users`
 | id  | int |
 | ------------- | ------------- |
-| username  | varchar  |
-| email | email |
-| hashedPassword | string|
+| username  | string (30) |
+| email | string (256) |
+| hashedPassword | string |
 
 -------------------
 
 `Tags`
 | id  | int |
 | ------------- | ------------- |
-| tag_name | varchar  |
+| tag_name | string (100) |
 
 -------------------
 
