@@ -55,7 +55,24 @@ Database Schema:
 `Users`
 | id  | int |
 | ------------- | ------------- |
-| first_name  | varchar  |
-| last_name  | varchar  |
+| username  | varchar  |
 | email | email |
 | hashedPassword | hashedPassword |
+
+-------------------
+
+'Tags'
+| id  | int |
+| ------------- | ------------- |
+| tag_name | varchar  |
+
+-------------------
+
+'Tagged_Notes'
+| id  | int |
+| ------------- | ------------- |
+| tag_Id | int  |
+| note_Id | int  |
+
+`tagId` references `Tags` table
+`noteId` references `Notes` table 
