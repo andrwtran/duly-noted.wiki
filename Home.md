@@ -61,14 +61,14 @@ Database Schema:
 
 -------------------
 
-'Tags'
+`Tags`
 | id  | int |
 | ------------- | ------------- |
 | tag_name | varchar  |
 
 -------------------
 
-'Tagged_Notes'
+`Tagged_Notes`
 | id  | int |
 | ------------- | ------------- |
 | tag_Id | int  |
