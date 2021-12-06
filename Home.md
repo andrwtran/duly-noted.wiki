@@ -57,7 +57,7 @@ Database Schema:
 | ------------- | ------------- |
 | username  | varchar  |
 | email | email |
-| hashedPassword | hashedPassword |
+| hashedPassword | string|
 
 -------------------
 
