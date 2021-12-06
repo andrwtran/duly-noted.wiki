@@ -76,8 +76,8 @@ Database Schema:
 `Tagged_Notes`
 | id  | int |
 | ------------- | ------------- |
-| tag_Id | int  |
-| note_Id | int  |
+| tagId | int  |
+| noteId | int  |
 
 `tagId` references `Tags` table
 
