@@ -55,8 +55,8 @@ Database Schema:
 `Users`
 | id  | int |
 | ------------- | ------------- |
-| username  | string (30) |
-| email | string (256) |
+| username  | string (30), unique |
+| email | string (256), unique |
 | hashedPassword | string |
 
 -------------------
