@@ -26,8 +26,6 @@ Books
 * Delete book (and all notes in it)
 * Browse a list of user's books
 
-(BONUS)
-
 Tags
 
 * Create a tag
