@@ -26,26 +26,29 @@ Books
 * Delete book (and all notes in it)
 * Browse a list of user's books
 
+--------------------------------------------
+
 Database Schema:
 
 `Books`
 | id  | int |
 | ------------- | ------------- |
 | book_name  | varchar  |
-|userId | int |
+| userId | int |
 
-`listId` references `Lists` table
+`userId` references `Users` table
 
 
 -------------------
 
-`Lists`
+`Notes`
 | id  | int |
 | ------------- | ------------- |
-| list_name  | varchar  |
-| userId  | int  |
+| note_name  | varchar  |
+| note_txt  | text  |
+| bookId  | int  |
 
-`userId` references `Users` table 
+`bookId` references `Books` table 
 
 -------------------
 
