@@ -25,3 +25,34 @@ Books
 * Edit name of a book and notes in that book
 * Delete book (and all notes in it)
 * Browse a list of user's books
+
+Database Schema:
+
+`Books`
+| id  | int |
+| ------------- | ------------- |
+| book_name  | varchar  |
+|userId | int |
+
+`listId` references `Lists` table
+
+
+-------------------
+
+`Lists`
+| id  | int |
+| ------------- | ------------- |
+| list_name  | varchar  |
+| userId  | int  |
+
+`userId` references `Users` table 
+
+-------------------
+
+`Users`
+| id  | int |
+| ------------- | ------------- |
+| first_name  | varchar  |
+| last_name  | varchar  |
+| email | email |
+| hashedPassword | hashedPassword |
