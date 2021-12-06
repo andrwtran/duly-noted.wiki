@@ -75,4 +75,5 @@ Database Schema:
 | note_Id | int  |
 
 `tagId` references `Tags` table
+
 `noteId` references `Notes` table 
