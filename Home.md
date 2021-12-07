@@ -69,7 +69,7 @@ Database Schema:
 `Tags`
 | id  | int |
 | ------------- | ------------- |
-| tag_name | string (50) |
+| tag_name | string (30) |
 
 -------------------
 
