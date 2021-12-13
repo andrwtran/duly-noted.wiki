@@ -26,7 +26,7 @@ Books
 
 Search
 
-*Search for notes
+* Search for notes
 
 --------------------------------------------
 
