@@ -24,12 +24,9 @@ Books
 * Delete book (and all notes in it)
 * Browse a list of user's books
 
-Tags
+Search
 
-* Create a new tag
-* Add or remove tags from notes
-* Browse a list of user's tags
-* Clicking on a tag display all tagged notes
+*Search for notes
 
 --------------------------------------------
 
@@ -65,20 +62,3 @@ Database Schema:
 | hashedPassword | string |
 
 -------------------
-
-`Tags`
-| id  | int |
-| ------------- | ------------- |
-| tag_name | string (30) |
-
--------------------
-
-`Tagged_Notes`
-| id  | int |
-| ------------- | ------------- |
-| tagId | int  |
-| noteId | int  |
-
-`tagId` references `Tags` table
-
-`noteId` references `Notes` table 
