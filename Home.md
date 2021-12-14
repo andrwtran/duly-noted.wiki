@@ -76,7 +76,8 @@ Database Schema:
 | tagId | integer |
 | noteId | integer |
 
-`tagId` references `Tags` table 
+`tagId` references `Tags` table
+ 
 `noteId` references `Notes` table 
 
 -------------------
