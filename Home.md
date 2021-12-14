@@ -33,10 +33,10 @@ Search
 Database Schema:
 
 `Books`
-| id  | int |
+| id  | integer |
 | ------------- | ------------- |
 | book_name  | string (50)  |
-| userId | int |
+| userId | integer |
 
 `userId` references `Users` table
 
@@ -44,21 +44,39 @@ Database Schema:
 -------------------
 
 `Notes`
-| id  | int |
+| id  | integer |
 | ------------- | ------------- |
 | note_name  | string (50) |
 | note_txt  | text  |
-| bookId  | int  |
+| bookId  | integer |
 
 `bookId` references `Books` table 
 
 -------------------
 
 `Users`
-| id  | int |
+| id  | integer |
 | ------------- | ------------- |
 | username  | string (30), unique |
 | email | string (256), unique |
 | hashedPassword | string |
+
+-------------------
+
+`Tags`
+| id  | integer |
+| ------------- | ------------- |
+| tag_name | string (30) |
+
+-------------------
+
+`TaggedNotes`
+| id  | integer |
+| ------------- | ------------- |
+| tagId | integer |
+| noteId | integer |
+
+`tagId` references `Tags` table 
+`noteId` references `Notes` table 
 
 -------------------
