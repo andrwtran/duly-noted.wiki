@@ -8,25 +8,33 @@ Signup, log in, demo user
 
 * New users can sign up
 * Existing users can log in
-* Demo login button to try out all features without an account.
+* Demo login button to try out all features without an account
 
 Notes
 
 * Create a new note
 * Edit a note
 * Delete a note
-* Browse other notes
+* Browse a list of notes by book
 
 Books
 
 * Create a new book to hold user's notes
 * Edit name of a book and notes in that book
 * Delete book (and all notes in it)
-* Browse a list of user's books
+* Browse a list of books
 
 Search
 
 * Search for notes
+
+Tags
+
+* Create a new tag to tag user's notes
+* Edit the name of a tag
+* Remove a tag from a note
+* Add a tag to a note
+* Browse a list of notes by tag
 
 --------------------------------------------
 
